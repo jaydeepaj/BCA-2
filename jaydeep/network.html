@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Network Security Certificate</title>
+
+<style>
+/* ================= BODY ================= */
+body{
+  background:linear-gradient(135deg,#e0f2ff,#ffffff);
+  font-family:"Segoe UI", Georgia, serif;
+  margin:0;
+  padding:20px;
+}
+
+/* ================= CERTIFICATE ================= */
+.certificate{
+  width:200%;
+  max-width:1000px;
+  margin:40px auto;
+  padding:40px;
+  background:#fff;
+  border:12px solid #1e90ff;
+  text-align:center;
+  box-shadow:0 15px 35px rgba(0,0,0,0.2);
+
+  position:relative;   /* 🔥 REQUIRED FOR LOGO */
+}
+  /* DASH BORDER FIX */
+.certificate::before{
+  content:"";
+  position:absolute;
+  inset:12px;
+  border:3px dashed #ff4d4d;
+  pointer-events:none; /* 🔥 CLICK FIX */
+}
+
+/* ================= LOGO ================= */
+.cert-logo{
+  position:absolute;
+  top:20px;
+  right:20px;
+  width:120px;
+}
+
+/* ================= TEXT ================= */
+.title{
+  font-size:32px;
+  font-weight:bold;
+  color:#005cbf;
+  letter-spacing:3px;
+}
+
+.subtitle{
+  font-size:18px;
+  margin-top:15px;
+}
+
+.name{
+  font-size:32px;
+  margin:25px 0;
+  color:#003366;
+  font-weight:bold;
+  text-transform:uppercase;
+}
+
+.course{
+  font-size:24px;
+  color:#005cbf;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+.badge{
+  font-size:45px;
+  margin:20px 0;
+}
+
+.meta{
+  margin-top:15px;
+  font-size:14px;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+  display:flex;
+  justify-content:space-between;
+  margin-top:50px;
+  font-weight:bold;
+}
+
+.sign{
+  width:220px;
+  border-top:2px solid #000;
+  padding-top:5px;
+}
+
+/* ================= BUTTON ================= */
+.print-btn{
+  margin:30px auto;
+  display:block;
+  padding:12px 30px;
+  font-size:16px;
+  background:#0a58ff;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+
+  position:relative;
+  z-index:9999;   /* 🔥 CLICK GUARANTEE */
+}
+
+.print-btn:hover{
+  background:#003ecb;
+}
+
+/* ================= PRINT (PDF) ================= */
+@media print{
+  body{
+    background:white;
+    padding:0;
+  }
+
+  .print-btn{
+    display:none;
+  }
+
+  .certificate{
+    width:100%;
+    margin:0;
+    box-shadow:none;
+  }
+}
+
+/* ================= PAGE SIZE ================= */
+@page{
+  size:A4 landscape;
+  margin:10mm;
+}
+</style>
+</head>
+
+<body>
+
+  <script>
+
+  if(localStorage.getItem("quizPassed")!=="yes"){
+    alert("please pass the quiz first!");
+    window.location.href="network-quiz.html";
+  }
+  </script>
+
+<div class="certificate">
+   <img src="images/logo.png" class="cert-logo" alt="CyberShield Logo">
+
+
+  <div class="title">CERTIFICATE OF ACHIEVEMENT</div>
+  <div class="subtitle">This certificate is proudly presented to</div>
+
+  <!-- STUDENT NAME -->
+  <div class="name" id="certName">STUDENT NAME</div>
+
+  <div class="subtitle">for successfully completing the professional course</div>
+  <div class="course">NETWORK SECURITY</div>
+
+  <div class="badge">🎓</div>
+
+  <div class="meta">
+    Date: <span id="date"></span> |
+    Certificate ID: <b id="cid"></b>
+  </div>
+
+  <div class="footer">
+    <div class="sign">Instructor Signature</div>
+    <div class="sign">Authorized Authority</div>
+  </div>
+
+  <button onclick="printCertificate()" class="print-btn">
+  Download PDF
+</button>
+</div>
+
+<script>
+/* ===== Get Student Name ===== */
+const studentName = localStorage.getItem("student");
+
+if(studentName){
+  document.getElementById("certName").innerText = studentName;
+}else{
+  document.getElementById("certName").innerText = "STUDENT NAME";
+}
+
+/* ===== Date ===== */
+document.getElementById("date").innerText =
+  new Date().toLocaleDateString();
+
+/* ===== Certificate ID ===== */
+document.getElementById("cid").innerText =
+  "CSL-" + Math.floor(100000 + Math.random() * 900000);
+</script>
+
+</body>
+</html>

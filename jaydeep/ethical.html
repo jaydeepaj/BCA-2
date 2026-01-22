@@ -1,0 +1,223 @@
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ethical Hacking Certificate</title>
+
+<style>
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* ================= BODY ================= */
+body{
+  background:linear-gradient(120deg,#cfd9df,#e2ebf0);
+  font-family:'Georgia','Segoe UI',serif;
+  padding:20px;
+}
+
+/*  CERTIFICATE  */
+.certificate{
+  width:200%;
+  max-width:1000px;
+  margin:40px auto;
+  padding:45px;
+  background:radial-gradient(circle at top,#fffbe6,#ffffff);
+  border:15px solid transparent;
+  border-image:linear-gradient(45deg,#ff4d4d,#ffb84d,#ff8080);
+  border-image-slice:1;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,0.25);
+  position:relative;
+  min-height:600px;
+}
+
+/* DASH BORDER FIX */
+.certificate::before{
+  content:"";
+  position:absolute;
+  inset:12px;
+  border:3px dashed #ff4d4d;
+  pointer-events:none; /* 🔥 CLICK FIX */
+}
+
+/* ================= LOGO ================= */
+.cert-logo{
+  position:absolute;
+  top:20px;
+  right:20px;
+  width:120px;
+}
+
+/* ================= TEXT ================= */
+.title{
+  font-size:32px;
+  letter-spacing:2px;
+  color:#b30000;
+  font-weight:bold;
+}
+
+.subtitle{
+  font-size:18px;
+  margin-top:12px;
+}
+
+.name{
+  font-size:34px;
+  margin:25px 0;
+  color:#8b0000;
+  font-weight:bold;
+  text-transform:uppercase;
+}
+
+.course{
+  font-size:26px;
+  color:#b30000;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+.badge{
+  margin:25px auto;
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  background:linear-gradient(45deg,#ff4d4d,#ffb84d);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:38px;
+  box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+.meta{
+  font-size:14px;
+  margin-top:15px;
+}
+
+.footer{
+  margin-top:45px;
+  display:flex;
+  justify-content:space-between;
+  font-weight:bold;
+}
+
+.sign{
+  width:220px;
+  border-top:2px solid #000;
+  padding-top:5px;
+}
+
+/* ================= BUTTON ================= */
+.print-btn{
+  margin:30px auto;
+  display:block;
+  padding:12px 30px;
+  font-size:16px;
+  background:#0a58ff;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+  position:relative;
+  z-index:9999;
+}
+
+.print-btn:hover{
+  background:#003ecb;
+}
+
+/* ================= PRINT ================= */
+@media print{
+  body{
+    background:white;
+    padding:0;
+  }
+
+  .print-btn{
+    display:none;
+  }
+
+  .certificate{
+    width:100%;
+    margin:0;
+    box-shadow:none;
+  }
+}
+
+@page{
+  size:A4 landscape;
+  margin:10mm;
+}
+</style>
+</head>
+
+<body>
+  <script>
+
+  if(localStorage.getItem("quizPassed")!=="yes"){
+    alert("please pass the quiz first!");
+    window.location.href="ethical-quiz.html";
+  }
+  </script>
+
+<div class="certificate">
+  <img src="images/logo.png" class="cert-logo" alt="CyberShield Logo">
+
+  <div class="title">CERTIFICATE OF ACHIEVEMENT</div>
+  <div class="subtitle">This certificate is proudly presented to</div>
+
+  <!-- STUDENT NAME -->
+  <div class="name" id="certName">STUDENT NAME</div>
+
+  <div class="subtitle">for successfully completing the professional course</div>
+  <div class="course">ETHICAL HACKING</div>
+
+  <div class="badge">🎓</div>
+
+  <div class="meta">
+    Date: <span id="date"></span> |
+    Certificate ID: <b id="cid"></b>
+  </div>
+
+  <div class="footer">
+    <div class="sign">Instructor Signature</div>
+    <div class="sign">Authorized Authority</div>
+  </div>
+
+  <button onclick="printCertificate()" class="print-btn">
+  Download PDF
+</button>
+</div>
+ 
+<script>
+/* ===== Get Student Name ===== */
+const studentName = localStorage.getItem("student");
+
+if(studentName){
+  document.getElementById("certName").innerText = studentName;
+}else{
+  document.getElementById("certName").innerText = "STUDENT NAME";
+}
+
+/* ===== Date ===== */
+document.getElementById("date").innerText =
+  new Date().toLocaleDateString();
+
+/* ===== Certificate ID ===== */
+document.getElementById("cid").innerText =
+  "CSL-" + Math.floor(100000 + Math.random() * 900000);
+  
+  function printCertificate(){
+  setTimeout(() => {
+    window.print();
+  }, 300);
+}
+</script>
+
+</body>
+</html>

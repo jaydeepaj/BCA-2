@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Security Demo</title>
+  <style>
+body {
+  
+  margin: 0;
+  font-family: Arial, sans-serif;
+  
+  color: white;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  
+}
+
+.hero h1 {
+  font-size: 36px;
+  color: #00ccb3;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #00ccb3;
+  opacity: 0.9;
+}
+
+.hero h1:hover{
+    color: #00ccb3;
+}
+.hero button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background: #00ffcc;
+  color: black;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: #00ccb3;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: #151a2e;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,255,204,0.3);
+}
+video {
+  
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  filter: none;
+  opacity: 1;
+  transform: none;
+}
+</style>
+</head>
+
+<body>
+
+  <video autoplay loop muted>
+  <source src="video.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Cyber Security Learning Platform</h1>
+    <p>Learn • Practice • Secure Your Future</p>
+    <button onclick="goLogin()">Get Started</button>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features">
+
+    <div class="card">
+      <h2>🧠 About</h2>
+      <p>Cyber security basics information, threats, skills</p>
+    </div>
+
+    <div class="card">
+      <h2>🧪 Lab</h2>
+      <p>Hands-on practice with real cyber security labs.</p>
+    </div>
+
+    <div class="card">
+      <h2>🛠 Tools</h2>
+      <p>Professional hacking and security tools access.</p>
+    </div>
+
+    <div class="card">
+      <h2>🎓 Courses</h2>
+      <p>Ethical Hacking, Network Security, Kali Linux & more.</p>
+    </div>
+
+  </section>
+
+  <script>
+
+    function goLogin() {
+  window.location.href = "login.html";
+}
+  </script>
+</body>
+</html>

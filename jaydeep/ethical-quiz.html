@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ethical Hacking Quiz</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI",Arial,sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#1f4037,#99f2c8);
+  padding:30px;
+}
+
+.quiz-container{
+  max-width:900px;
+  margin:auto;
+  background:#ffffff;
+  padding:35px;
+  border-radius:15px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+.quiz-title{
+  text-align:center;
+  font-size:30px;
+  color:#1f4037;
+  margin-bottom:25px;
+  font-weight:bold;
+}
+
+.question{
+  margin-bottom:22px;
+}
+
+.question p{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.options label{
+  display:block;
+  padding:10px 15px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  margin-bottom:8px;
+  cursor:pointer;
+}
+
+.options input{
+  margin-right:10px;
+}
+
+.quiz-btn{
+  display:block;
+  margin:30px auto;
+  padding:12px 35px;
+  font-size:16px;
+  background:#1f4037;
+  color:white;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+}
+
+.quiz-btn:hover{
+  background:#12241f;
+}
+
+.result{
+  text-align:center;
+  font-size:20px;
+  font-weight:bold;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="quiz-container">
+
+  <div class="quiz-title">Ethical Hacking Quiz</div>
+
+  <form>
+
+    <!-- Q1 -->
+    <div class="question">
+      <p>1. Ethical hacking is done for?</p>
+      <div class="options">
+        <label><input type="radio" name="q1" value="Security Testing">Security Testing</label>
+        <label><input type="radio" name="q1" value="Illegal Hacking">Illegal Hacking</label>
+        <label><input type="radio" name="q1" value="Data Theft">Data Theft</label>
+        <label><input type="radio" name="q1" value="Spying">Spying</label>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="question">
+      <p>2. Which tool is used for network scanning?</p>
+      <div class="options">
+        <label><input type="radio" name="q2" value="Nmap">Nmap</label>
+        <label><input type="radio" name="q2" value="Photoshop">Photoshop</label>
+        <label><input type="radio" name="q2" value="MS Word">MS Word</label>
+        <label><input type="radio" name="q2" value="Excel">Excel</label>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question">
+      <p>3. Kali Linux is based on?</p>
+      <div class="options">
+        <label><input type="radio" name="q3" value="Debian">Debian</label>
+        <label><input type="radio" name="q3" value="Ubuntu">Ubuntu</label>
+        <label><input type="radio" name="q3" value="Windows">Windows</label>
+        <label><input type="radio" name="q3" value="Red Hat">Red Hat</label>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="question">
+      <p>4. Phishing attack is used to?</p>
+      <div class="options">
+        <label><input type="radio" name="q4" value="Steal Information">Steal Information</label>
+        <label><input type="radio" name="q4" value="Improve Speed">Improve Speed</label>
+        <label><input type="radio" name="q4" value="Upgrade System">Upgrade System</label>
+        <label><input type="radio" name="q4" value="Install OS">Install OS</label>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="question">
+      <p>5. SQL Injection mainly targets?</p>
+      <div class="options">
+        <label><input type="radio" name="q5" value="Database">Database</label>
+        <label><input type="radio" name="q5" value="Hardware">Hardware</label>
+        <label><input type="radio" name="q5" value="Network Cable">Network Cable</label>
+        <label><input type="radio" name="q5" value="CPU">CPU</label>
+      </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="question">
+      <p>6. Which tool is used for password cracking?</p>
+      <div class="options">
+        <label><input type="radio" name="q6" value="John the Ripper">John the Ripper</label>
+        <label><input type="radio" name="q6" value="Chrome">Chrome</label>
+        <label><input type="radio" name="q6" value="Firefox">Firefox</label>
+        <label><input type="radio" name="q6" value="Notepad">Notepad</label>
+      </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="question">
+      <p>7. DoS stands for?</p>
+      <div class="options">
+        <label><input type="radio" name="q7" value="Denial of Service">Denial of Service</label>
+        <label><input type="radio" name="q7" value="Data of System">Data of System</label>
+        <label><input type="radio" name="q7" value="Download on Server">Download on Server</label>
+        <label><input type="radio" name="q7" value="Domain of Service">Domain of Service</label>
+      </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="question">
+      <p>8. Which type of hacker is legal?</p>
+      <div class="options">
+        <label><input type="radio" name="q8" value="White Hat">White Hat</label>
+        <label><input type="radio" name="q8" value="Black Hat">Black Hat</label>
+        <label><input type="radio" name="q8" value="Grey Hat">Grey Hat</label>
+        <label><input type="radio" name="q8" value="Script Kiddie">Script Kiddie</label>
+      </div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="question">
+      <p>9. Firewall is used for?</p>
+      <div class="options">
+        <label><input type="radio" name="q9" value="Protection">Protection</label>
+        <label><input type="radio" name="q9" value="Gaming">Gaming</label>
+        <label><input type="radio" name="q9" value="Storage">Storage</label>
+        <label><input type="radio" name="q9" value="Backup">Backup</label>
+      </div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="question">
+      <p>10. First phase of ethical hacking is?</p>
+      <div class="options">
+        <label><input type="radio" name="q10" value="Reconnaissance">Reconnaissance</label>
+        <label><input type="radio" name="q10" value="Exploitation">Exploitation</label>
+        <label><input type="radio" name="q10" value="Maintaining Access">Maintaining Access</label>
+        <label><input type="radio" name="q10" value="Reporting">Reporting</label>
+      </div>
+    </div>
+
+    <button type="button" class="quiz-btn" onclick="checkQuiz()">Submit Quiz</button>
+    <div class="result" id="result"></div>
+
+  </form>
+</div>
+
+<script>
+function checkQuiz(){
+
+  const answers={
+    q1:"Security Testing",
+    q2:"Nmap",
+    q3:"Debian",
+    q4:"Steal Information",
+    q5:"Database",
+    q6:"John the Ripper",
+    q7:"Denial of Service",
+    q8:"White Hat",
+    q9:"Protection",
+    q10:"Reconnaissance"
+  };
+
+  let score = 0;
+
+for (let q in answers) {
+  let userAns = document.querySelector(`input[name="${q}"]:checked`);
+  if (userAns && userAns.value === answers[q]) {
+    score++;
+  }
+}
+
+let result = document.getElementById("result");
+
+if (score >= 5) {
+  result.innerHTML = `🎉 PASSED<br>Score: ${score}`;
+  localStorage.setItem("quizPassed", "yes");
+  setTimeout(() => {
+    window.location.href = "ethical.html";
+  }, 2500);
+} else {
+  result.innerHTML = `FAILED<br>Score: ${score}`;
+}
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Cyber Security Lab</title>
+<link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+<div class="login-container">
+
+
+<div id="loginBox">
+  <h2>Cyber Security Laboratory</h2>
+
+  <input type="text" id="loginUser" placeholder="Username">
+
+  <div class="password-box">
+    <input type="password" id="loginPass" placeholder="Password">
+    <span class="eye" onclick="togglePassword('loginPass', this)">👁</span>
+  </div>
+  <p id="errorMsg">Username and Password incorrect</p>
+
+  <button onclick="login()">Login</button>
+  <p id="loginMsg"></p>
+
+  <p>
+    New user? <a href="#" onclick="showSignup()">Create Account</a><br>
+    <a href="#" onclick="forgetPassword()">Forgot Password?</a>
+  </p>
+</div>
+
+
+<div id="signupBox" style="display:none;">
+  <h2>Create Account</h2>
+
+  <input type="text" id="suUser" placeholder="Username">
+
+  <div class="password-box">
+    <input type="password" id="suPass" placeholder="Password">
+    <span class="eye" onclick="togglePassword('suPass', this)">👁</span>
+  </div>
+
+  <button onclick="signup()">Create Account</button>
+  <p id="signupMsg"></p>
+  <p><a href="#" onclick="showLogin()">Back to Login</a></p>
+</div>
+
+</div>
+
+<script>
+  
+
+function togglePassword(id, eye){
+let p = document.getElementById(id);
+
+if(p.type === "password"){
+p.type = "text";
+eye.textContent = "🙈";
+} else {
+p.type = "password";
+eye.textContent = "👁";
+}
+}
+
+function showSignup(){
+loginBox.style.display = "none";
+signupBox.style.display = "block";
+}
+
+function showLogin(){
+signupBox.style.display = "none";
+loginBox.style.display = "block";
+}
+
+function signup(){
+let u = suUser.value.trim();
+let p = suPass.value.trim();
+
+if(!u || !p){
+signupMsg.innerText = "All fields required!";
+return;
+}
+
+if(localStorage.getItem("user_"+u)){
+signupMsg.innerText = "Username already exists!";
+return;
+}
+
+localStorage.setItem("user_"+u, p);
+alert("Account Created Successfully!");
+showLogin();
+}
+
+function login(){
+let u = loginUser.value.trim();
+let p = loginPass.value.trim();
+
+let stored = localStorage.getItem("user_"+u);
+
+if(!stored){
+loginMsg.innerText = "User not found!";
+return;
+}
+
+if(stored === p){
+localStorage.setItem("loggedIn","yes");
+window.location.href = "index.html";
+} else {
+loginMsg.innerText = "Wrong password!";
+}
+}
+
+function forgetPassword(){
+let u = prompt("Enter Username:");
+let p = localStorage.getItem("user_"+u);
+alert(p ? "Your Password: " + p : "User not found!");
+}
+
+
+
+</script>
+
+</body>
+</html>

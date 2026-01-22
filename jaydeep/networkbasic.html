@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Networking Basics | Cyber Security Lab</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Segoe UI, sans-serif;
+}
+
+body {
+  background: #0b0f1a;
+  color: #fff;
+}
+
+/* ===== Header ===== */
+header {
+  padding: 30px;
+  text-align: center;
+  background: linear-gradient(90deg, #00ffcc, #0066ff);
+}
+
+header h1 {
+  color: #000;
+}
+
+/* ===== Layout ===== */
+.container {
+  padding: 40px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.section h2 {
+  color: #00ffcc;
+  margin-bottom: 15px;
+}
+
+/* ===== Cards ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #00ffcc;
+  transition: 0.3s;
+  
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ffcc;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  border: 1px solid #00ffcc;
+  padding: 10px;
+  text-align: center;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #00ffcc;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* ===== Quiz Answers ===== */
+#answers button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  background: #111827;
+  color: #00ffcc;
+  border: 1px solid #00ffcc;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#answers button:hover {
+  background: #00ffcc;
+  color: #000;
+}
+
+/* ===== Terminal ===== */
+#terminal {
+  background: #000;
+  border: 1px solid #00ffcc;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+#output {
+  height: 180px;
+  overflow: auto;
+  color: #00ffcc;
+  font-family: monospace;
+  margin-bottom: 10px;
+}
+
+#cmd {
+  width: 100%;
+  background: #000;
+  color: #00ffcc;
+  border: none;
+  outline: none;
+  font-family: monospace;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  color: #00ffcc;
+}
+
+/* ===== Timer ===== */
+#timer {
+  color: #00ffcc;
+  font-weight: bold;
+  margin: 10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌐 Networking Basics</h1>
+<p>Learn • Practice • Secure</p>
+</header>
+
+<div class="container">
+
+<div class="section">
+<h2>📘 Introduction</h2>
+<p>Networking is the backbone of cyber security. It allows devices to communicate using IP, ports, and protocols securely.</p>
+</div>
+
+<div class="section">
+<h2>🌍 Types of Networks</h2>
+<div class="cards">
+<div class="card">🏠 LAN - Local Area Network</div>
+<div class="card">🌐 WAN - Wide Area Network</div>
+<div class="card">📡 MAN - Metropolitan Area Network</div>
+<div class="card">📱 PAN - Personal Area Network</div>
+</div>
+</div>
+
+<div class="section">
+<h2>🧱 OSI Model</h2>
+<div class="cards">
+<div class="card">1. Physical</div>
+<div class="card">2. Data Link</div>
+<div class="card">3. Network</div>
+<div class="card">4. Transport</div>
+<div class="card">5. Session</div>
+<div class="card">6. Presentation</div>
+<div class="card">7. Application</div>
+</div>
+</div>
+
+<div class="section">
+<h2>🚪 Ports & Protocols</h2>
+<table>
+<tr><th>Port</th><th>Protocol</th><th>Use</th></tr>
+<tr><td>21</td><td>FTP</td><td>File Transfer</td></tr>
+<tr><td>22</td><td>SSH</td><td>Secure Login</td></tr>
+<tr><td>80</td><td>HTTP</td><td>Web</td></tr>
+<tr><td>443</td><td>HTTPS</td><td>Secure Web</td></tr>
+<tr><td>53</td><td>DNS</td><td>Name Resolve</td></tr>
+</table>
+</div>
+
+<div class="section">
+<h2>💻 Live Terminal Lab</h2>
+<div id="terminal">
+<div id="output">CyberLab Terminal v1.0<br>Type: help</div>
+<input id="cmd" placeholder="root@cyberlab:~$" onkeydown="runCmd(event)">
+</div>
+</div>
+
+<div class="section">
+<h2>🧠 Networking Quiz</h2>
+<div id="timer">Time: 30</div>
+<p id="question"></p>
+<div id="answers"></div>
+<button class="btn" onclick="nextQuestion()">Next</button>
+<p id="scoreBox"></p>
+<button class="btn" id="certBtn" style="display:none" onclick="downloadCert()">🎓 Download Certificate</button>
+</div>
+
+</div>
+
+<div class="footer">© 2025 Cyber Security Lab</div>
+
+<script>
+// ================= QUIZ + TIMER =================
+const quiz = [
+  { q: "Which protocol uses port 80?", a: ["FTP", "HTTP", "SSH", "DNS"], c: 1 },
+  { q: "Which OSI layer handles IP?", a: ["Transport", "Network", "Session", "Physical"], c: 1 },
+  { q: "LAN stands for?", a: ["Large", "Local Area Network", "Light", "None"], c: 1 },
+  { q: "Port 22 is for?", a: ["FTP", "SSH", "DNS", "HTTP"], c: 1 }
+];
+
+let index = 0;
+let score = 0;
+let time = 30;
+let timer;
+
+const question = document.getElementById("question");
+const answers = document.getElementById("answers");
+const scoreBox = document.getElementById("scoreBox");
+const certBtn = document.getElementById("certBtn");
+const timerBox = document.getElementById("timer");
+
+function startTimer() {
+  clearInterval(timer);
+  time = 30;
+  timer = setInterval(() => {
+    timerBox.innerText = "Time: " + time;
+    time--;
+    if (time < 0) nextQuestion();
+  }, 1000);
+}
+
+function loadQuiz() {
+  question.innerText = quiz[index].q;
+  answers.innerHTML = "";
+  quiz[index].a.forEach((o, i) => {
+    answers.innerHTML += `<button onclick="check(${i})">${o}</button>`;
+  });
+  startTimer();
+}
+
+function check(i) {
+  if (i === quiz[index].c) {
+    score++;
+    alert("Correct ✅");
+  } else {
+    alert("Wrong ❌");
+  }
+}
+
+function nextQuestion() {
+  clearInterval(timer);
+  index++;
+  if (index < quiz.length) {
+    loadQuiz();
+  } else {
+    question.innerText = "Quiz Completed 🎉";
+    answers.innerHTML = "";
+    timerBox.innerText = "";
+    scoreBox.innerText = `Score: ${score}/${quiz.length}`;
+    if (score >= 3) certBtn.style.display = "inline-block";
+  }
+}
+
+function downloadCert() {
+  let name = prompt("Enter your name");
+  let text = `CERTIFICATE OF COMPLETION
+
+${name}
+Completed NETWORKING BASICS
+Score: ${score}/${quiz.length}`;
+
+  let blob = new Blob([text], { type: "text/plain" });
+  let a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "Networking_Certificate.txt";
+  a.click();
+}
+
+loadQuiz();
+
+// ================= TERMINAL =================
+function runCmd(e) {
+  if (e.key === "Enter") {
+    let cmd = document.getElementById("cmd").value.trim();
+    let out = document.getElementById("output");
+
+    out.innerHTML += `<br>root@cyberlab:~$ ${cmd}`;
+
+    if (cmd === "help")
+      out.innerHTML += "<br>help, ipconfig, ping, nmap, clear";
+    else if (cmd === "ipconfig")
+      out.innerHTML += "<br>IPv4: 192.168.1.10";
+    else if (cmd === "ping")
+      out.innerHTML += "<br>Reply from 8.8.8.8";
+    else if (cmd === "nmap")
+      out.innerHTML += "<br>Open ports: 22, 80, 443";
+    else if (cmd === "clear")
+      out.innerHTML = "CyberLab Terminal v1.0<br>Type: help";
+    else
+      out.innerHTML += "<br>Command not found";
+
+    document.getElementById("cmd").value = "";
+    out.scrollTop = out.scrollHeight;
+  }
+}
+</script>
+
+</body>
+</html>

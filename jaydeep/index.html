@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script>
+    if (localStorage.getItem("loggedIn") !== "yes") {
+      window.location.href = "demo.html";
+    }
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Security Laboratory</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <div class="nav-card">
+
+  <nav>
+
+    <a href="javascript:void(0)" onclick="toggleMain('about')">🔐 About</a>
+    <a href="javascript:void(0)" onclick="toggleMain('labs')">🧑‍💻 Labs</a>
+    <a href="javascript:void(0)" onclick="toggleMain('tools')">🛠️💻 Tools</a>
+    <a href="javascript:void(0)" onclick="toggleMain('hackers')">🧑‍💻Hackers</a>
+    <a href="javascript:void(0)" onclick="toggleMain('quiz')">🧠 Quiz</a>
+    <a href="javascript:void(0)" onclick="toggleMain('contact')">🎧💬 Contact</a>
+
+  </nav>
+</div>
+  <header>
+    <a href="courses.html" class="card-link">
+      <div class="nagu">
+        <div class="card1">
+          <h3>📚 Courses</h3>
+          <p>Ethical Hacking, Network Security,more</p>
+        </div>
+      </div>
+
+    </a>
+
+
+    <div class="text">
+
+      <h1 class="move-text">Welcome to <br> Cyber Security Lab</h1>
+      <p>• Learn • Practice • Secure </p>
+    </div>
+
+
+    <button onclick="login()" class="login-btn" id="loginBtn">Login</button>
+    <button onclick="logout()" class="logout-btn" id="logoutBtn">Logout</button>
+  </header>
+
+
+  <!-- hackers -->
+  <section id="hackers" style="display: none;">
+    <div class="hackers-section">
+
+      <!-- LEFT IMAGE -->
+      <div class="hackers-image">
+        <img src="hackers Image.png" alt="Types of Hackers">
+      </div>
+
+      <!-- RIGHT INFO -->
+      <div class="hacker-cards">
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>⚪ White Hat Hacker (Click to View)</h3>
+          <div class="card-content">
+            <li><b>White Hat</b><br> hackers are ethical hackers who legally work to improve cybersecurity by finding
+              and fixing </li>
+
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>Work with organization to improve security</li>
+            <li> penetration testing & vulnerabilities assessments</li>
+            <li>follow ethical guidelines & legal path's</li>
+            <li> get paid legally for their expertise</li>
+          </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>⚫ Black Hat Hacker (Click to View)</h3>
+          <div class="card-content">
+            <li><b>Black Hat</b><br>hackers are cybercriminals who break into systems for malicious purposes, such as
+              theft or sabotage</li>
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>use hacking to exploit and attack networks and systems</li>
+            <li>steal sensitive data, personal information and money</li>
+            <li>use malware and other malicious tools</li>
+            <li>often engage in illegal activities and cybercrime</li>
+          </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>🟡 Script Kiddies Hacker (Click to View)</h3>
+
+          <div class="card-content">
+            <li><b>Script Kiddies</b><br>are inexperienced hackers who use pre-written scripts
+              and program to hack into system, often for fun or to</li>
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>use existing tools and exploits created by other</li>
+            <li>lack advanced technical knowledge</li>
+            <li>hack to impress peers, cause disruption, or just for fun </li>
+
+
+          </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>🟢 Green Hat Hacker (Click to View)</h3>
+          <div class="card-content">
+            <li><b>Green Hat</b> hackers are newcomers to hacking who are eager to learn and improve thier skill. they
+              re in the process of becominf hackers. </li>
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>spend time learning and experimenting with hacking</li>
+            <li>often use hacking tools and resources for Practice</li>
+            <li>seek to prove themselves and ern respect in the hacker community</li>
+          </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>🔵 Blue Hat Hacker (Click to View)</h3>
+          <div class="card-content">
+            <li><b>Blue Hat</b> hackers are often tasked with bug testing and finding vulnerabilities before software is
+              released to the public</li>
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>hired by companies to test security of software and system</li>
+            <li>conduct penetration testing to find flaws</li>
+            <li>create simulation od cyber attackes for defense trainning</li>
+          </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>🔴 Red Hat Hacker (Click to View)</h3>
+          <div class="card-content">
+            <li><b>Red Hat</b>hackers,also known as vigilante hackers, focus on targeting and dismanting malicious black
+              hat hackers and their networks</li>
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>use aggressive techniques to attack black hat hackers</li>
+            <li>employ methods sucdh as launching attacks and taking over servers</li>
+            <li>disrupt and destroy dangerous cybercriminal infrastructure</li>
+
+          </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>🟠 State Hackers (Click to View)</h3>
+          <div class="card-content">
+            <li><b>State hackers</b> operate as part of government organization conducting cyber espinoge,attacks,or
+              survelliance to benefit thier country </li>
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>target other nations government and military networks</li>
+            <li>steal sensitive information or disrupt critical infrastructure</li>
+            <li>conduct cyber warfare and espionage activities</li>
+          </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>🔵 Whistleblowers Hacker (Click to View)</h3>
+          <div class="card-content">
+            <li><b>Whistleblowers</b>use hacking or lek sensitive information to expose governmental,
+              corporate, or institutional wrongdoing</li>
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>expose illegal or unethical activities</li>
+            <li>works for public interest,not money</li>
+            <li>collects proof (emails,logs,files).</li>
+            <li>reports to jourmlists or authorities first</li>
+          </div>
+        </div>
+
+        <div class="card" onclick="toggleCard(this)">
+          <h3>🔵 Gray Hat (Click to View)</h3>
+          <div class="card-content">
+            <li><b>Gray hat</b> hackers operate between the white hat and black hats. they might hack without permission
+              but with good intentions</li>
+            <li><b>HOW THEY OPERATE</b></li>
+            <li>hack into system to find vulnerabilities and report them </li>
+            <li>sometimes ask for a fee to fix the discovered vulnerabilities</li>
+            <li>operate without explicit approval from the system owner</li>
+            <li>will not have malicious intent, but methods may be questtionable</li>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+  </section>
+  <!-- quiz -->
+  <section id="quiz" style="display:none;">
+    <h2>MCA Quiz</h2>
+
+    <form id="quizForm">
+
+      <p>1. What does HTML stand for?</p>
+      <input type="radio" name="q1" value="a"> High Text Machine Language<br>
+      <input type="radio" name="q1" value="b"> Hyper Text Markup Language<br>
+      <input type="radio" name="q1" value="c"> Home Tool Markup Language<br>
+
+
+      <p>2. Which is a Cyber Security tool?</p>
+      <input type="radio" name="q2" value="a"> Wireshark<br>
+      <input type="radio" name="q2" value="b"> MS Word<br>
+      <input type="radio" name="q2" value="c"> Excel<br>
+
+
+      <p>3. Which attack targets web applications?</p>
+      <input type="radio" name="q3" value="a"> Phishing<br>
+      <input type="radio" name="q3" value="b"> SQL Injection<br>
+      <input type="radio" name="q3" value="c"> DoS<br>
+
+      <br>
+      <button type="button" onclick="submitQuiz()">Submit Quiz</button>
+    </form>
+
+    <h3 id="quizResult"></h3>
+  </section>
+
+  <section id="about" style="display:none;">
+    <div class="card-container">
+
+      <div class="card">
+        <h2>About the Lab</h2>
+        <p>
+          The Cyber Security Laboratory is designed to provide hands-on experience
+          in ethical hacking, network security, cryptography, and digital forensics.
+        </p>
+        <hr>
+
+        <h2>About Me</h2>
+        <p>
+          My name is Jaydeep Wajave. I am a Cyber Security learner with a strong interest
+          in ethical hacking and system security. I am learning and practicing cyber
+          security concepts through hands-on laboratory experiments.
+        </p>
+
+        <h2>Basic Information</h2>
+        <ul>
+          <li><b>Field:</b> Cyber Security</li>
+          <li><b>Role:</b> Student / Learner</li>
+          <li><b>Focus Area:</b> Ethical Hacking & Network Security</li>
+          <li><b>Experience Level:</b> Beginner</li>
+        </ul>
+
+        <h2>Skills</h2>
+        <ul>
+          <li>Ethical Hacking Basics</li>
+          <li>Network Scanning</li>
+          <li>Password Security</li>
+          <li>Web Application Security (SQL Injection, XSS)</li>
+          <li>Linux Fundamentals</li>
+          <li>Security Tools Handling</li>
+        </ul>
+
+        <h2>Cybersecurity Threats (Short)</h2>
+        <ul>
+          <li><strong>Malware</strong> – viruses, ransomware, spyware</li>
+          <li><strong>Phishing</strong> – fake emails/messages stealing data</li>
+          <li><strong>DDoS</strong> – flooding systems to shut them down</li>
+          <li><strong>Hacking</strong> – exploiting software vulnerabilities</li>
+          <li><strong>Insider threats</strong> – employees misusing access</li>
+          <li><strong>Password attacks</strong> – brute force, credential theft</li>
+          <li><strong>Man-in-the-Middle</strong> – intercepting communications</li>
+          <li><strong>Zero-day attacks</strong> – exploiting unknown flaws</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="labs" style="display:none;">
+    <h2>Laboratory Experiments</h2>
+
+    <div class="card-container1">
+
+      <!-- LAB 1 -->
+      <div class="card">
+        <h3 onclick="toggleLab('passwordDetails')">
+          Lab 1: Password Cracking (Click to View)
+        </h3>
+
+        <div id="passwordDetails" class="lab-details">
+          <p>
+            Password cracking is the process of recovering passwords from stored or transmitted data.
+            This lab helps students understand how weak passwords can be compromised.
+          </p>
+          <h4>Objectives</h4>
+          <ul>
+            <li>Understand password hashing</li>
+            <li>Learn brute-force and dictionary attacks</li>
+            <li>Analyze password strength</li>
+          </ul>
+          <h4>Types of Password Cracking</h4>
+          <ul>
+            <li><b>Brute Force Attack:</b> Tries all possible combinations</li>
+            <li><b>Dictionary Attack:</b> Uses a predefined wordlist</li>
+            <li><b>Rainbow Table Attack:</b> Uses precomputed hash tables</li>
+          </ul>
+          <h4>Sample Commands (Linux)</h4>
+          <pre>
+
+openssl passwd -1 password123Dictionary attack using John the Ripper
+
+john --wordlist=wordlist.txt hashes.txt
+
+Show cracked passwords
+
+john --show hashes.txt </pre>
+          <p><b>Result:</b>
+            Weak passwords are cracked easily. Strong passwords reduce risk.</p>
+        </div>
+      </div>
+
+      <!-- LAB 2 -->
+      <div class="card">
+        <h3 onclick="toggleLab('networkDetails')">
+          Lab 2: Network Scanning (Click to View)
+        </h3>
+
+        <div id="networkDetails" class="lab-details">
+          <p>Network scanning is used to identify active hosts, open ports, and services in a network.</p>
+          <h4>Objectives</h4>
+          <ul>
+            <li>Discover live hosts</li>
+            <li>Identify open ports</li>
+            <li>Detect vulnerabilities</li>
+          </ul>
+          <h4>Tools Used</h4>
+          <ul>
+            <li>Nmap</li>
+            <li>Netdiscover</li>
+          </ul>
+          <h4>Sample Commands</h4>
+          <pre>
+
+Scan a target IP
+
+nmap 192.168.1.1
+
+Scan open ports
+
+nmap -p 1-1000 192.168.1.1 </pre>
+          <p><b>Result:</b> Network structure and open ports identified.</p>
+        </div>
+      </div>
+
+      <!-- LAB 3 -->
+      <div class="card">
+        <h3 onclick="toggleLab('cryptoDetails')">
+          Lab 3: Cryptography (Click to View)
+        </h3>
+
+        <div id="cryptoDetails" class="lab-details">
+          <p>Cryptography secures data using encryption and decryption techniques.</p>
+          <h4>Objectives</h4>
+          <ul>
+            <li>Understand encryption algorithms</li>
+            <li>Implement symmetric and asymmetric cryptography</li>
+          </ul>
+          <h4>Algorithms</h4>
+          <ul>
+            <li>AES</li>
+            <li>RSA</li>
+            <li>DES</li>
+          </ul>
+          <h4>Sample Commands</h4>
+          <pre>
+
+Encrypt a file using AES
+
+openssl enc -aes-256-cbc -in data.txt -out data.enc
+
+Decrypt the file
+
+openssl enc -d -aes-256-cbc -in data.enc -out data.txt </pre>
+          <p><b>Result:</b> Data confidentiality achieved.</p>
+        </div>
+      </div>
+
+      <!-- LAB 4 -->
+      <div class="card">
+        <h3 onclick="toggleLab('webDetails')">
+          Lab 4: Web Security (Click to View)
+        </h3>
+
+        <div id="webDetails" class="lab-details">
+
+
+          <p>Web security focuses on protecting web applications from attacks.</p>
+          <h4>Objectives</h4>
+          <ul>
+            <li>Understand common web attacks</li>
+            <li>Test web application vulnerabilities</li>
+          </ul>
+          <h4>Attacks Covered</h4>
+          <ul>
+            <li>SQL Injection</li>
+            <li>Cross-Site Scripting (XSS)</li>
+          </ul>
+          <h4>Tools</h4>
+          <ul>
+            <li>Burp Suite</li>
+            <li>OWASP ZAP</li>
+          </ul>
+          <p><b>Result:</b>
+            Web vulnerabilities identified and analyzed.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <section id="tools" style="display:none;">
+    <h2>Cyber Security Tools</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>Kali Linux</h3>
+        <p>
+          Kali Linux is a penetration testing operating system used for ethical hacking
+          and cyber security research.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Wireshark</h3>
+        <p>
+          Wireshark is a network protocol analyzer used to capture and analyze network traffic.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Nmap</h3>
+        <p>
+          Nmap is a network scanning tool used to discover hosts, open ports, and services.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Metasploit</h3>
+        <p>
+          Metasploit is a penetration testing framework used to test system vulnerabilities
+          in a controlled environment.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Burp Suite</h3>
+        <p>
+          Burp Suite is a web security testing tool used to find vulnerabilities in web applications.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>OWASP ZAP</h3>
+        <p>
+          OWASP ZAP is an open-source web application security scanner for finding vulnerabilities.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>John the Ripper</h3>
+        <p>
+          John the Ripper is a password cracking tool used to test password strength.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Hydra</h3>
+        <p>
+          Hydra is a password brute-force tool used to test login security.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Aircrack-ng</h3>
+        <p>
+          Aircrack-ng is a wireless security tool used for Wi-Fi network testing.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Netcat</h3>
+        <p>
+          Netcat is a networking utility used for debugging and network communication.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>SQLmap</h3>
+        <p>
+          SQLmap is an automated tool used to detect and exploit SQL injection vulnerabilities.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Hashcat</h3>
+        <p>
+          Hashcat is an advanced password recovery and hashing tool.
+        </p>
+      </div>
+
+    </div>
+
+    <p><b>Note:</b> All
+
+      <h2>Cyber Security Tools Practical</h2>
+      <div class="box">
+      <h2>Encryption Tool</h2>
+
+      <textarea id="input text" placeholder="enter text..."></textarea>
+       
+      <button onclick="encrypt()">Encrypt</button>
+      <button onclick="decrypt()">decrypt</button>
+
+      <textarea id="output text" placeholder="result..."></textarea>
+
+      </div>
+
+  </section>
+  <section id="contact" style="display:none;">
+    <div class="card-container">
+      <div class="card">
+        <h2>Contact</h2>
+
+        <p>
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:jaydeepwajave8@gmail.com">
+            jaydeepwajave8@gmail.com
+          </a>
+        </p>
+
+        <p>
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:+919529555408">
+            +91 95295 55408
+          </a>
+        </p>
+
+        <div style="margin-top:20px; font-size:24px;">
+
+
+          <a href="https://www.instagram.com/your_instagram_id" target="_blank" style="margin-right:15px;">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+
+          <a href="https://wa.me/919529555408" target="_blank" style="margin-right:15px;">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+
+          <a href="https://twitter.com/your_twitter_id" target="_blank">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>© 2025 Cyber Security Laboratory | All Rights Reserved</p>
+  </footer>
+  <script>
+
+
+    /* ================= SCROLL HIDE / SHOW LOGOUT ================= */
+    let lastScrollTop = 0;
+
+    window.addEventListener("scroll", () => {
+      const logoutBtn = document.getElementById("logoutBtn");
+      if (!logoutBtn) return;
+
+      let currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+      if (currentScroll > lastScrollTop) {
+        // Scroll Down → Hide
+        logoutBtn.style.top = "-80px";
+        logoutBtn.style.opacity = "0";
+      } else {
+        // Scroll Up → Show
+        logoutBtn.style.top = "20px";
+        logoutBtn.style.opacity = "1";
+      }
+
+      lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+    });
+
+    /* ================= LOGIN BUTTON REDIRECT ================= */
+    function goToLogin() {
+      window.location.href = "login.html";
+    }
+
+    /* ================= CHECK LOGIN STATUS ================= */
+    window.onload = () => {
+      const loginBtn = document.getElementById("loginBtn");
+      const logoutBtn = document.getElementById("logoutBtn");
+
+      if (!loginBtn || !logoutBtn) return;
+
+      if (localStorage.getItem("loggedIn") === "yes") {
+        loginBtn.style.display = "none";
+        logoutBtn.style.display = "block";
+      } else {
+        loginBtn.style.display = "block";
+        logoutBtn.style.display = "none";
+      }
+    };
+
+    /* ================= LOGIN SUCCESS ================= */
+    function loginSuccess() {
+      localStorage.setItem("loggedIn", "yes");
+      window.location.href = "index.html";
+    }
+
+    /* ================= LOGOUT ================= */
+    function logout() {
+      localStorage.removeItem("loggedIn");
+      window.location.href = "login.html";
+    }
+
+    /* ================= QUIZ SUBMIT ================= */
+    function submitQuiz() {
+      let score = 0;
+
+      if (document.querySelector('input[name="q1"]:checked')?.value === "b") score++;
+      if (document.querySelector('input[name="q2"]:checked')?.value === "a") score++;
+      if (document.querySelector('input[name="q3"]:checked')?.value === "b") score++;
+
+      const result = document.getElementById("quizResult");
+      if (result) {
+        result.innerText = "Your Score: " + score + " / 3";
+      }
+
+      localStorage.setItem("quizScore", score);
+    }
+
+    /* ================= TOGGLE PASSWORD DETAILS ================= */
+    function toggleDetails() {
+      const details = document.getElementById("passwordDetails");
+      if (!details) return;
+
+      details.style.display =
+        details.style.display === "none" ? "block" : "none";
+    }
+
+    /* ================= TOGGLE SINGLE SECTION ================= */
+    function toggleSection(id) {
+      const section = document.getElementById(id);
+      if (!section) return;
+
+      const isHidden = getComputedStyle(section).display === "none";
+      section.style.display = isHidden ? "block" : "none";
+    }
+
+    /* ================= MAIN SECTION SWITCH ================= */
+    function toggleMain(id) {
+      const sections = ["about", "labs", "tools", "hackers", "contact", "quiz"];
+
+      sections.forEach(sec => {
+        const el = document.getElementById(sec);
+        if (el) el.style.display = "none";
+      });
+
+      const active = document.getElementById(id);
+      if (active) active.style.display = "block";
+    }
+
+    function toggleLab(id) {
+      const allLabs = document.querySelectorAll(".lab-details");
+
+      allLabs.forEach(lab => {
+        if (lab.id === id) {
+          lab.style.display =
+            lab.style.display === "block" ? "none" : "block";
+        } else {
+          lab.style.display = "none";
+        }
+      });
+    }
+    /* hackers page open */
+    function toggleCard(card) {
+
+      // Sab cards band karo
+      document.querySelectorAll('.card').forEach(c => {
+        if (c !== card) {
+          c.classList.remove('active');
+        }
+      });
+
+      // Clicked card toggle
+      card.classList.toggle('active');
+    }
+  </script>
+</body>
+
+</html>

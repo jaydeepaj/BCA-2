@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Courses | Cyber Security Lab</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+  <h1>📚 Cyber Security Courses</h1>
+  <button class="back-btn" onclick="history.back()">⬅ Back</button>
+</header>
+
+<section class="course-container">
+  
+  
+  <div class="card5">
+  <h3>Networking Basics</h3>
+  <p>Learn IP, Ports, OSI Model</p>
+  <a href="networkbasic.html">Open Lab</a>
+</div>
+
+  <!-- Course 1 -->
+  <div class="course-card" onclick="toggleDetails(this)">
+  <div class="course-header">
+    <h3>🛡 Ethical Hacking </h3>
+    <h3> (Click To View) </h3>
+  </div>
+
+  <div class="course-detail">
+      <h1>Module 1: Introduction to Ethical Hacking</h1>
+
+<h2>1. What is Ethical Hacking?</h2>
+<p><strong>Ethical Hacking</strong> is the authorized practice of testing computer systems, networks, and applications to identify security weaknesses <strong>before malicious hackers exploit them</strong>.</p>
+<p>An ethical hacker uses the same techniques and tools as a cybercriminal, but:</p>
+<ul>
+  <li>Has <strong>written permission</strong></li>
+  <li>Works <strong>legally</strong></li>
+  <li>Follows <strong>ethical guidelines</strong></li>
+  <li>Reports vulnerabilities for fixing</li>
+</ul>
+<p><strong>Goal:</strong> Improve security, not cause harm.</p>
+
+<h3>Definition</h3>
+<p>Ethical hacking is the process of identifying vulnerabilities in systems by simulating real-world cyberattacks with the owner’s permission.</p>
+
+<h2>2. Difference between Hacker, Cracker, and Ethical Hacker</h2>
+    <div class="scroll-x">
+
+    <div class="box">
+<table>
+  <tr>
+    <th>Feature</th>
+    <th>Hacker</th>
+    <th>Cracker</th>
+    <th>Ethical Hacker</th>
+  </tr>
+  <tr>
+    <td>Intent</td>
+    <td>Can be positive or neutral</td>
+    <td>Always malicious</td>
+    <td>Legal & protective</td>
+  </tr>
+  <tr>
+    <td>Authorization</td>
+    <td>May or may not have permission</td>
+    <td>No permission</td>
+    <td>Written permission</td>
+  </tr>
+  <tr>
+    <td>Purpose</td>
+    <td>Learning, innovation, or exploration</td>
+    <td>Stealing, damaging, illegal access</td>
+    <td>Securing systems</td>
+  </tr>
+  <tr>
+    <td>Legal</td>
+    <td>Depends on activity</td>
+    <td>Illegal</td>
+    <td>Legal</td>
+  </tr>
+  <tr>
+    <td>Example</td>
+    <td>Programmer, security researcher</td>
+    <td>Data thief, ransomware attacker</td>
+    <td>Penetration tester</td>
+  </tr>
+</table>
+      </div>
+</div>
+
+<h2>3. Types of Hackers</h2>
+
+<h3>White Hat Hacker</h3>
+<ul>
+  <li>Also called <strong>Ethical Hacker</strong></li>
+  <li>Works for organizations to secure systems</li>
+  <li>Performs penetration testing and audits</li>
+  <li>Follows the law and ethics</li>
+</ul>
+<p><strong>Example:</strong> Cybersecurity analyst testing a bank’s network</p>
+
+<h3>Black Hat Hacker</h3>
+<ul>
+  <li>Malicious hacker</li>
+  <li>Hacks for personal gain or damage</li>
+  <li>Steals data, spreads malware, demands ransom</li>
+</ul>
+<p><strong>Example:</strong> Ransomware attacker targeting hospitals</p>
+
+<h3>Grey Hat Hacker</h3>
+<ul>
+  <li>Between white and black hat</li>
+  <li>May hack without permission but <strong>without malicious intent</strong></li>
+  <li>Often reports vulnerabilities afterward</li>
+</ul>
+<p><strong>Example:</strong> Finding a website flaw without permission and informing the owner</p>
+
+<h2>4. Roles of an Ethical Hacker in Cybersecurity</h2>
+<ul>
+  <li>Identify security loopholes</li>
+  <li>Simulate real cyberattacks</li>
+  <li>Protect sensitive data</li>
+  <li>Prevent financial and reputational loss</li>
+  <li>Improve system architecture</li>
+  <li>Support incident response teams</li>
+  <li>Assist in compliance audits</li>
+</ul>
+
+<h2>5. Importance of Ethical Hacking</h2>
+
+<h3>Security Assessment</h3>
+<ul>
+  <li>Tests how secure systems really are</li>
+  <li>Identifies weak passwords, open ports, misconfigurations</li>
+  <li>Provides real‑world security evaluation</li>
+</ul>
+
+<h3>Vulnerability Discovery</h3>
+<ul>
+  <li>Finds hidden vulnerabilities in networks, web apps, databases, wireless systems</li>
+  <li>Fixes vulnerabilities before attackers exploit them</li>
+</ul>
+
+<h3>Compliance and Risk Management</h3>
+<ul>
+  <li>Helps comply with ISO 27001, GDPR, HIPAA, PCI‑DSS, IT Act (India)</li>
+  <li>Avoids legal penalties, improves trust, manages cyber risk effectively</li>
+</ul>
+
+<h2>6. Ethical Hacking Phases (Hacking Lifecycle)</h2>
+
+<h3>Phase 1: Reconnaissance</h3>
+<p><strong>Goal:</strong> Collect information about target</p>
+<ul>
+  <li>Passive reconnaissance</li>
+  <li>Active reconnaissance</li>
+</ul>
+<p><strong>Tools:</strong> WHOIS, Google Dorking, OSINT</p>
+
+<h3>Phase 2: Scanning</h3>
+<p><strong>Goal:</strong> Identify live systems, open ports, vulnerabilities</p>
+<p><strong>Tools:</strong> Nmap, Nessus, OpenVAS</p>
+
+<h3>Phase 3: Gaining Access</h3>
+<p><strong>Goal:</strong> Exploit vulnerabilities to enter system</p>
+<p><strong>Methods:</strong> Password cracking, SQL injection, buffer overflow</p>
+
+<h3>Phase 4: Maintaining Access</h3>
+<p>Check if attacker can maintain access (simulation only)</p>
+
+<h3>Phase 5: Covering Tracks</h3>
+<p>Understand how attackers hide activities (demo only, never delete logs)</p>
+    
+    <h2>🌐 Module 2: Computer Networks Basics (For Ethical Hacking)</h2>
+
+  
+
+    
+      <h4>1. What is a Computer Network?</h4>
+      <p>
+        A computer network is a group of connected computers and devices used to
+        share data, resources, and services.
+      </p>
+      <ul>
+        <li>Find open ports</li>
+        <li>Intercept data</li>
+        <li>Identify weak configurations</li>
+      </ul>
+      <p><b>Examples:</b> Internet, College LAN, Office Network, Home Wi-Fi</p>
+    
+
+    
+      <h4>2. Types of Networks</h4>
+      <p><b>LAN:</b> Small area, high speed (Home, Office)</p>
+      <p><b>MAN:</b> City-wide network (Cable TV)</p>
+      <p><b>WAN:</b> Large distance (Internet)</p>
+      <p>📌 Hackers target LANs and WANs</p>
+    
+
+    <div class="box">
+      <h4>3. OSI Model (7 Layers)</h4>
+      <ol>
+        <li>Application – HTTP, FTP</li>
+        <li>Presentation – Encryption</li>
+        <li>Session – Session control</li>
+        <li>Transport – Ports, TCP/UDP</li>
+        <li>Network – IP, Routing</li>
+        <li>Data Link – MAC Address</li>
+        <li>Physical – Cables, Signals</li>
+      </ol>
+      <p>📌 Layer-wise attacks are analyzed</p>
+    </div>
+
+   
+      <h4>4. TCP/IP Model</h4>
+      <p>Application → OSI 7,6,5</p>
+      <p>Transport → OSI 4</p>
+      <p>Internet → OSI 3</p>
+      <p>Network Access → OSI 2,1</p>
+    
+
+    
+      <h4>5. IP Addressing</h4>
+      <p><b>IPv4:</b> 32-bit (192.168.1.1)</p>
+      <p><b>IPv6:</b> 128-bit (Future use)</p>
+      <p><b>Private IP Ranges:</b></p>
+      <ul>
+        <li>10.0.0.0 – 10.255.255.255</li>
+        <li>172.16.0.0 – 172.31.255.255</li>
+        <li>192.168.0.0 – 192.168.255.255</li>
+      </ul>
+    
+
+    
+      <h4>6. Subnetting</h4>
+      <p>Divides network into smaller networks</p>
+      <ul>
+        <li>Improves performance</li>
+        <li>Increases security</li>
+        <li>Efficient IP usage</li>
+      </ul>
+      <p>/24 → 254 hosts</p>
+      <p>/16 → 65,534 hosts</p>
+    
+
+    
+      <h4>7. MAC Address</h4>
+      <p>48-bit physical address</p>
+      <p>Example: 00:1A:2B:3C:4D:5E</p>
+      <p>Used in ARP spoofing & MAC flooding</p>
+    
+
+    
+      <h4>8. Networking Devices</h4>
+      <ul>
+        <li>Router – Connects networks</li>
+        <li>Switch – LAN communication</li>
+        <li>Hub – Broadcasts data</li>
+        <li>Firewall – Filters traffic</li>
+        <li>IDS/IPS – Detects attacks</li>
+      </ul>
+    
+
+    
+      <h4>9. Ports & Services</h4>
+      <p>21-FTP | 22-SSH | 23-Telnet</p>
+      <p>25-SMTP | 53-DNS | 80-HTTP</p>
+      <p>443-HTTPS</p>
+      <p>📌 Open ports = attack points</p>
+    
+
+    
+      <h4>10. Networking Protocols</h4>
+      <ul>
+        <li>HTTP / HTTPS</li>
+        <li>FTP</li>
+        <li>SSH</li>
+        <li>DNS</li>
+        <li>SMTP / POP3</li>
+      </ul>
+    
+
+    
+      <h4>11. Data Transmission</h4>
+      <p>Unicast – One to One</p>
+      <p>Broadcast – One to All</p>
+      <p>Multicast – One to Many</p>
+    
+
+    
+      <h4>12. Network Topologies</h4>
+      <p>Star, Bus, Ring, Mesh</p>
+      <p>📌 Star topology is most secure</p>
+    
+
+    
+      <h4>13. Network Security</h4>
+      <p>Firewall, NAT, VPN, IDS/IPS</p>
+      <p>📌 Hackers try to bypass defenses</p>
+   
+
+    
+      <h4>14. Importance for Ethical Hacking</h4>
+      <p>
+        Networking is the foundation of ethical hacking.
+        Without it, scanning, sniffing, MITM, and exploitation are impossible.
+      </p>
+    <div class="course">
+  <h2>Ethical Hacking</h2>
+ <input type="text" id="name1" placeholder="Enter Student Name" onclick="event.stopPropagation()">
+
+<button onclick="event.stopPropagation(); goEthical()">🎓 Get Certificate</button>
+</div>
+
+  </div>
+
+    </div>
+  </div>
+
+  <!-- Course 2 -->
+  <div class="course-card" onclick="toggleDetails(this)">
+    <h3>🌐 Network Security</h3>
+     <h3> (Click To View) </h3>
+    <div class="course-detail">
+      <h1>MODULE 1: Introduction to Network Security</h1>
+
+<h2>1. What is Network Security?</h2>
+<p>
+Network Security is the process of protecting computer networks, systems, and data from unauthorized access, cyber attacks, misuse, and failures.
+</p>
+
+<p>It includes:</p>
+<ul>
+<li>Hardware (Firewalls, Routers)</li>
+<li>Software (Antivirus, IDS/IPS)</li>
+<li>Security policies and procedures</li>
+</ul>
+
+<p>Network Security protects against:</p>
+<ul>
+<li><b>Unauthorized Access</b> – Preventing hackers from entering the network</li>
+<li><b>Attacks</b> – Malware, DDoS, hacking</li>
+<li><b>Misuse</b> – Preventing internal misuse</li>
+<li><b>Data Theft</b> – Protecting passwords and personal data</li>
+<li><b>Service Disruption</b> – Ensuring continuous availability</li>
+</ul>
+
+
+📌 Example: A college network using firewalls and authentication to prevent students from accessing restricted servers.
+
+
+<h2>2. Goals of Network Security (CIA Triad)</h2>
+<p>The CIA Triad is the foundation of network and information security.</p>
+
+<h3>1️⃣ Confidentiality</h3>
+<p>Ensures data is accessible only to authorized users.</p>
+<ul>
+<li>Encryption (HTTPS, VPN)</li>
+<li>Authentication (Username & Password)</li>
+<li>Access Control</li>
+<li>Firewalls</li>
+</ul>
+
+📌 Example: Only authorized employees can access payroll data.
+
+
+<h3>2️⃣ Integrity</h3>
+<p>Ensures data is accurate and not altered.</p>
+<ul>
+<li>Hashing (SHA algorithms)</li>
+<li>Digital Signatures</li>
+<li>Checksums</li>
+<li>Access Controls</li>
+</ul>
+
+📌 Example: Bank transaction data must not be modified during transfer.
+
+
+<h3>3️⃣ Availability</h3>
+<p>Ensures systems and services are accessible when needed.</p>
+<ul>
+<li>Backup Systems</li>
+<li>Redundancy</li>
+<li>Load Balancing</li>
+<li>DDoS Protection</li>
+</ul>
+
+📌 Example: Online banking services must be available 24/7.
+
+
+<h2>3. Importance of Network Security</h2>
+
+<h3>1️⃣ Protects Sensitive Data</h3>
+<ul>
+<li>Prevents data leaks</li>
+<li>Protects financial and personal data</li>
+</ul>
+
+📌 Example: Protecting credit card information in e-commerce websites.
+
+
+<h3>2️⃣ Prevents Cyber Attacks</h3>
+<ul>
+<li>Stops hacking attempts</li>
+<li>Blocks malware and ransomware</li>
+<li>Detects suspicious activities</li>
+</ul>
+      
+📌 Example: IDS detecting an intrusion attempt.
+
+
+<h3>3️⃣ Maintains Business Continuity</h3>
+<ul>
+<li>Prevents downtime</li>
+<li>Ensures smooth operations</li>
+<li>Protects reputation</li>
+</ul>
+
+<h3>4️⃣ Meets Legal Compliance</h3>
+<ul>
+<li>ISO 27001</li>
+<li>GDPR</li>
+<li>PCI-DSS</li>
+<li>IT Act (India)</li>
+</ul>
+
+📌 Example: Banks must comply with PCI-DSS.
+
+      <h1>MODULE 2: Network Security Threats & Attacks</h1>
+
+<h2>1. Network Security Threats</h2>
+<p>
+A network security threat is any possible danger that can harm a network, steal data, disrupt services, or gain unauthorized access.
+</p>
+
+<h3>Types of Threats</h3>
+
+<h3>1️⃣ Malware Threats</h3>
+<p>Malware is malicious software designed to damage or exploit systems.</p>
+<ul>
+<li>Virus</li>
+<li>Worm</li>
+<li>Trojan Horse</li>
+<li>Ransomware</li>
+<li>Spyware</li>
+</ul>
+<p><b>📌 Impact:</b></p>
+<ul>
+<li>Data loss</li>
+<li>System damage</li>
+<li>Unauthorized access</li>
+</ul>
+
+<h3>2️⃣ Insider Threats</h3>
+<p>Threats caused by authorized users such as employees or administrators.</p>
+<ul>
+<li>Data theft by employees</li>
+<li>Misuse of privileges</li>
+<li>Accidental data leakage</li>
+</ul>
+
+📌 Danger: Insiders already have access, making detection difficult.
+
+
+<h3>3️⃣ External Threats</h3>
+<p>Attacks launched by outside attackers over the internet.</p>
+<ul>
+<li>Hackers</li>
+<li>Cybercriminal groups</li>
+<li>Nation-state attackers</li>
+</ul>
+<p><b>📌 Methods used:</b></p>
+<ul>
+<li>Phishing</li>
+<li>Exploits</li>
+<li>Brute-force attacks</li>
+</ul>
+
+<h3>4️⃣ Zero-Day Threats</h3>
+<p>
+Attacks that exploit unknown vulnerabilities for which no patch exists.
+</p>
+
+📌 Risk: Highly dangerous because no immediate defense is available.
+
+
+<h2>2. Network Security Attacks</h2>
+<p>
+A network attack is an intentional action to compromise network security.
+</p>
+
+<h2>3. Common Network Attacks</h2>
+
+<h3>1️⃣ Denial of Service (DoS) & Distributed DoS (DDoS)</h3>
+<p><b>DoS Attack:</b></p>
+<ul>
+<li>Overloads server with fake requests</li>
+<li>Makes services unavailable</li>
+</ul>
+<p><b>DDoS Attack:</b></p>
+<ul>
+<li>Uses multiple infected systems (Botnet)</li>
+<li>Much harder to stop</li>
+</ul>
+
+📌 Impact: Website downtime and business loss.
+
+
+<h3>2️⃣ Man-in-the-Middle (MITM) Attack</h3>
+<p>An attacker secretly intercepts communication between two parties.</p>
+<ul>
+<li>Public Wi-Fi</li>
+<li>Unencrypted networks</li>
+</ul>
+<p><b>📌 Result:</b></p>
+<ul>
+<li>Data theft</li>
+<li>Session hijacking</li>
+</ul>
+
+<h3>3️⃣ Spoofing Attacks</h3>
+<p>Impersonating a trusted device.</p>
+<ul>
+<li>IP Spoofing</li>
+<li>ARP Spoofing</li>
+<li>DNS Spoofing</li>
+</ul>
+
+📌 Goal: Redirect traffic or steal information.
+
+
+<h3>4️⃣ Sniffing Attack</h3>
+<p>Capturing network packets to read sensitive data.</p>
+<ul>
+<li>Passwords</li>
+<li>Cookies</li>
+<li>Emails</li>
+</ul>
+<p><b>📌 Tools:</b></p>
+<ul>
+<li>Wireshark</li>
+<li>Tcpdump</li>
+</ul>
+
+<h3>5️⃣ Session Hijacking</h3>
+<p>Taking control of an active user session.</p>
+<ul>
+<li>Cookie theft</li>
+<li>MITM attacks</li>
+</ul>
+
+📌 Impact: Unauthorized account access.
+
+
+<h3>6️⃣ Replay Attack</h3>
+<p>Captured data packets are resent to gain unauthorized access.</p>
+
+📌 Example: Replaying authentication packets.
+
+
+<h3>7️⃣ Port Scanning</h3>
+<p>Scanning systems to find open ports and services.</p>
+<ul>
+<li>Identify weak points</li>
+</ul>
+
+📌 Tool: Nmap
+      
+
+<h3>8️⃣ Password Attacks</h3>
+<p>Attempts to crack passwords.</p>
+<ul>
+<li>Brute-force attack</li>
+<li>Dictionary attack</li>
+<li>Credential stuffing</li>
+</ul>
+
+📌 Result: Unauthorized access.
+
+
+<h2>4. Impact of Network Attacks</h2>
+<div class="impact">
+<ul>
+<li>Data theft</li>
+<li>Financial loss</li>
+<li>Service disruption</li>
+<li>Reputation damage</li>
+<li>Legal penalties</li>
+</ul>
+</div>
+
+<h2>5. Basic Protection Measures</h2>
+<div class="protection">
+<ul>
+<li>Firewalls</li>
+<li>IDS / IPS</li>
+<li>Encryption</li>
+<li>Strong passwords</li>
+<li>Network monitoring</li>
+</ul>
+ <div class="course">
+  <h2>Network Security</h2>
+  <input type="text" id="name2" placeholder="Enter Student Name" onclick="event.stopPropagation()">
+
+<button onclick="event.stopPropagation(); goNetwork()">🎓 Get Certificate</button>
+</div>
+</div>
+
+</div>
+</div>
+
+  <!-- Course 3 -->
+  <div class="course-card" onclick="toggleDetails(this)">
+    <h3>🐧 Kali Linux</h3>
+     <h3> (Click To View) </h3>
+    <div class="course-detail">
+      <h1>🟢 MODULE 1: Introduction to Kali Linux</h1>
+
+<h2>1️⃣ What is Kali Linux?</h2>
+<p>
+Kali Linux is a specialized Linux operating system designed for cyber security professionals.
+</p>
+
+<h3>🔹 Debian-based Linux Distribution</h3>
+<p>
+Kali Linux is built on Debian, which is a stable and popular Linux OS. Because of this, Kali supports:
+</p>
+<ul>
+<li>APT package manager</li>
+<li>Strong security updates</li>
+<li>Large software repository</li>
+</ul>
+
+<h3>🔹 Developed by Offensive Security</h3>
+<p>
+Kali Linux is developed and maintained by <b>Offensive Security (OffSec)</b>, a well-known cyber security company.
+</p>
+<ul>
+<li>OSCP Certification</li>
+<li>Penetration Testing Training</li>
+</ul>
+
+<h3>🔹 Purpose of Kali Linux</h3>
+<p>Kali Linux is mainly used for:</p>
+<ul>
+<li><b>Penetration Testing</b> – Finding security weaknesses</li>
+<li><b>Ethical Hacking</b> – Authorized security testing</li>
+<li><b>Digital Forensics</b> – Cyber crime investigation</li>
+</ul>
+
+<div class="note">
+📌 Kali Linux is NOT meant for normal daily use like Windows; it is designed only for security testing.
+</div>
+
+<h2>2️⃣ History & Versions of Kali Linux</h2>
+
+<h3>🔹 BackTrack → Kali Linux</h3>
+<p>
+Earlier, ethical hackers used <b>BackTrack Linux</b>.  
+In 2013, BackTrack was rebuilt and renamed as <b>Kali Linux</b>.
+</p>
+<ul>
+<li>More secure</li>
+<li>Better organized</li>
+<li>Easier to update</li>
+</ul>
+
+<h3>🔹 Rolling Release Model</h3>
+<p>
+Kali Linux follows a rolling release system:
+</p>
+<ul>
+<li>No need to reinstall for new versions</li>
+<li>Continuous updates</li>
+<li>Always latest tools & security patches</li>
+</ul>
+
+<p><b>Example:</b></p>
+<div class="code">
+sudo apt update && sudo apt upgrade
+</div>
+
+<h3>🔹 Kali Purple (Red Team + Blue Team)</h3>
+<ul>
+<li><b>Red Team</b> – Attacking systems (Ethical hacking)</li>
+<li><b>Blue Team</b> – Defending systems (Monitoring & detection)</li>
+</ul>
+<p>
+<b>Kali Purple</b> combines both:
+</p>
+<ul>
+<li>Penetration testing</li>
+<li>Security monitoring</li>
+<li>Incident response</li>
+</ul>
+
+<div class="note">
+📌 Kali Purple is mainly used for SOC (Security Operations Center) training.
+</div>
+
+<h2>3️⃣ Why Use Kali Linux?</h2>
+
+<h3>🔹 600+ Preinstalled Security Tools</h3>
+<p>
+Kali Linux includes hundreds of tools categorized into:
+</p>
+<ul>
+<li>Information Gathering</li>
+<li>Vulnerability Analysis</li>
+<li>Web Application Testing</li>
+<li>Wireless Attacks</li>
+<li>Exploitation</li>
+<li>Forensics</li>
+<li>Reverse Engineering</li>
+</ul>
+
+<p><b>Example Tools:</b></p>
+<ul>
+<li>Nmap</li>
+<li>Metasploit</li>
+<li>Burp Suite</li>
+<li>Wireshark</li>
+<li>Aircrack-ng</li>
+</ul>
+
+<h3>🔹 Open-Source & Free</h3>
+<ul>
+<li>Completely free</li>
+<li>Open-source code</li>
+<li>Download, modify & customize</li>
+</ul>
+
+<h3>🔹 Industry Standard</h3>
+<p>
+Used by:
+</p>
+<ul>
+<li>Ethical hackers</li>
+<li>Cyber security companies</li>
+<li>Government agencies</li>
+<li>Training institutes</li>
+</ul>
+
+<div class="note">
+📌 Many certifications like CEH & OSCP use Kali Linux in exams.
+</div>
+
+<h2>4️⃣ Kali Linux Editions</h2>
+
+<div class="edition">
+<h3>🔹 Installer</h3>
+<ul>
+<li>Full installation on hard disk</li>
+<li>Best for daily lab practice</li>
+<li>Requires disk partitioning</li>
+</ul>
+✔ Recommended for serious learners
+</div>
+
+<div class="edition">
+<h3>🔹 Live</h3>
+<ul>
+<li>Runs directly from USB/DVD</li>
+<li>No installation needed</li>
+<li>System resets after reboot</li>
+</ul>
+✔ Best for testing & demonstrations
+</div>
+
+<div class="edition">
+<h3>🔹 NetInstaller</h3>
+<ul>
+<li>Minimal ISO</li>
+<li>Downloads packages during installation</li>
+</ul>
+✔ Useful with good internet connection
+</div>
+
+<div class="edition">
+<h3>🔹 VirtualBox / VMware</h3>
+<ul>
+<li>Runs inside a virtual machine</li>
+<li>No risk to host OS</li>
+<li>Easy setup</li>
+</ul>
+✔ Best option for beginners
+</div>
+
+<div class="edition">
+<h3>🔹 Cloud Kali</h3>
+<ul>
+<li>Runs on AWS, Azure, Google Cloud</li>
+<li>Used for remote penetration testing</li>
+</ul>
+</div>
+
+<div class="edition">
+<h3>🔹 Kali Purple</h3>
+<ul>
+<li>Advanced enterprise edition</li>
+<li>Focused on Blue Team & SOC tools</li>
+</ul>
+✔ Used in enterprise environments
+</div>
+<h1>🟢 MODULE 2: Kali Linux Installation & Setup</h1>
+
+<h2>1️⃣ System Requirements</h2>
+<p>Before installing Kali Linux, your system must meet minimum hardware requirements.</p>
+
+<h3>🔹 Minimum Requirements</h3>
+<ul>
+<li><b>CPU:</b> 64-bit Processor</li>
+<li><b>RAM:</b> 2 GB (4 GB Recommended)</li>
+<li><b>Storage:</b> 20–40 GB Free Disk Space</li>
+<li><b>Internet:</b> Required for updates & NetInstaller</li>
+<li><b>Virtualization:</b> Enabled (VT-x / AMD-V)</li>
+</ul>
+
+<div class="note">
+📌 For smooth performance, higher RAM and SSD storage are recommended.
+</div>
+
+<h2>2️⃣ Installation Methods</h2>
+<p>Kali Linux can be installed in multiple ways depending on user needs.</p>
+
+<div class="method">
+<h3>🔹 A. Dual Boot (Windows + Kali Linux)</h3>
+<ul>
+<li>Kali and Windows run on same machine</li>
+<li>User selects OS at startup</li>
+</ul>
+<b>Steps:</b>
+<ol>
+<li>Create free disk space</li>
+<li>Create bootable USB</li>
+<li>Boot from USB</li>
+<li>Install Kali alongside Windows</li>
+</ol>
+✔ Advantage: Full hardware access<br>
+❌ Risk: Wrong partitioning may damage Windows
+<div class="note">📌 Recommended only for advanced users.</div>
+</div>
+
+<div class="method">
+<h3>🔹 B. Virtual Machine (VMware / VirtualBox)</h3>
+<ul>
+<li>Kali runs inside another OS</li>
+<li>Most safe and beginner-friendly</li>
+</ul>
+<b>Steps:</b>
+<ol>
+<li>Install VMware / VirtualBox</li>
+<li>Download Kali VM image</li>
+<li>Import & Run</li>
+</ol>
+✔ Safe ✔ Easy ✔ No risk to main OS
+<div class="note">📌 Best choice for beginners & students.</div>
+</div>
+
+<div class="method">
+<h3>🔹 C. Live USB (With / Without Persistence)</h3>
+<ul>
+<li>Runs directly from USB</li>
+<li>No installation on hard disk</li>
+</ul>
+<b>Types:</b>
+<ul>
+<li>Live Mode – No data saved</li>
+<li>Persistence Mode – Data saved on USB</li>
+</ul>
+✔ Portable ✔ No system changes<br>
+❌ Slower than installed OS
+</div>
+
+<div class="method">
+<h3>🔹 D. NetInstaller</h3>
+<ul>
+<li>Very small ISO</li>
+<li>Downloads packages during installation</li>
+</ul>
+✔ Lightweight<br>
+❌ Requires stable internet
+</div>
+
+<div class="method">
+<h3>🔹 E. WSL (Windows Subsystem for Linux)</h3>
+<ul>
+<li>Kali runs inside Windows</li>
+<li>No GUI hacking tools</li>
+</ul>
+✔ Lightweight<br>
+❌ Limited tool support
+</div>
+
+<div class="method">
+<h3>🔹 F. Cloud Installation</h3>
+<ul>
+<li>AWS</li>
+<li>Azure</li>
+<li>Google Cloud</li>
+</ul>
+✔ Remote access ✔ Professional use
+</div>
+
+<h2>3️⃣ Kali Linux Installation Steps (Installer Method)</h2>
+<ol>
+<li>Boot system using Kali USB</li>
+<li>Select <b>Graphical Install</b></li>
+<li>Choose language, location & keyboard</li>
+<li>Configure network</li>
+<li>Create user & password</li>
+<li>Disk partition: <b>Guided – Use entire disk</b></li>
+<li>Install GRUB bootloader</li>
+<li>Finish installation & reboot</li>
+</ol>
+
+<h2>4️⃣ Post-Installation Setup</h2>
+
+<h3>🔹 Update & Upgrade</h3>
+<div class="code">
+sudo apt update<br>
+sudo apt upgrade
+</div>
+✔ Updates tools ✔ Fixes bugs ✔ Improves security
+
+<h3>🔹 Installing Missing Tools</h3>
+<div class="code">
+sudo apt install nmap
+</div>
+
+<h3>🔹 Network Configuration</h3>
+<ul>
+<li>Wired: Automatic</li>
+<li>Wireless:
+    <ul>
+    <li>Install Wi-Fi drivers</li>
+    <li>Enable monitor mode</li>
+    </ul>
+</li>
+</ul>
+
+<p><b>Check network:</b></p>
+<div class="code">
+ip a
+</div>
+
+<h3>🔹 Desktop Environments</h3>
+<table>
+<tr>
+<th>Environment</th>
+<th>Features</th>
+</tr>
+<tr>
+<td>XFCE</td>
+<td>Fast & Lightweight (Default)</td>
+</tr>
+<tr>
+<td>GNOME</td>
+<td>Modern UI</td>
+</tr>
+<tr>
+<td>KDE</td>
+<td>Highly Customizable</td>
+</tr>
+<tr>
+<td>MATE</td>
+<td>Classic UI</td>
+</tr>
+</table>
+<p>Switch desktop environment during login.</p>
+
+<h2>5️⃣ User & Root Configuration</h2>
+<p>Default user: <b>kali</b></p>
+<p>Root access via:</p>
+<div class="code">
+sudo su
+</div>
+<div class="note">
+📌 Direct root login is disabled for security.
+</div>
+
+<h2>6️⃣ Kali Linux Tools Update</h2>
+<div class="code">
+sudo apt full-upgrade
+</div>
+
+<h2>7️⃣ Common Installation Issues</h2>
+<table>
+<tr>
+<th>Issue</th>
+<th>Solution</th>
+</tr>
+<tr>
+<td>Black screen</td>
+<td>Install graphics drivers</td>
+</tr>
+<tr>
+<td>Wi-Fi not detected</td>
+<td>Install firmware</td>
+</tr>
+<tr>
+<td>Slow performance</td>
+<td>Increase RAM</td>
+</tr>
+<tr>
+<td>VM error</td>
+<td>Enable virtualization in BIOS</td>
+</tr>
+</table>
+      <div class="course">
+  <h2>Kali Linux</h2>
+  <input type="text" id="name3" placeholder="Enter Student Name" onclick="event.stopPropagation()">
+
+<button onclick="event.stopPropagation(); goKali()">🎓 Get Certificate</button>
+</div>
+
+</div>
+
+</section>
+   
+  <script>
+function toggleDetails(card){
+
+  // Close other cards
+  document.querySelectorAll('.course-card').forEach(c=>{
+    if(c !== card){
+      c.classList.remove('active');
+    }
+  });
+
+  card.classList.toggle('active');
+}
+
+/* ===== Name Cleaner ===== */
+function cleanName(name){
+  return name.trim().replace(/\s+/g, " ");
+}
+
+function goEthical(){
+  let n = document.getElementById("name1").value;
+  if(n === ""){
+    alert("Enter full name");
+    return;
+  }
+  localStorage.setItem("student", cleanName(n));
+  window.location = "ethical.html";
+}
+
+function goNetwork(){
+  let n = document.getElementById("name2").value;
+  if(n === ""){
+    alert("Enter full name");
+    return;
+  }
+  localStorage.setItem("student", cleanName(n));
+  window.location = "network.html";
+}
+
+function goKali(){
+  let n = document.getElementById("name3").value;
+  if(n === ""){
+    alert("Enter full name");
+    return;
+  }
+  localStorage.setItem("student", cleanName(n));
+  window.location = "kali.html";
+}
+  </script>
+</body>
+</html>

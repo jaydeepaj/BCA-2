@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kali Linux Quiz</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins","Segoe UI",sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+}
+
+.quiz-container{
+  
+  max-width:900px;
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(15px);
+  padding:40px;
+  border-radius:20px;
+  color:#fff;
+  box-shadow:0 25px 50px rgba(0,0,0,0.4);
+}
+
+.quiz-title{
+  text-align:center;
+  font-size:32px;
+  font-weight:700;
+  letter-spacing:2px;
+  margin-bottom:25px;
+}
+
+.question{
+  margin-bottom:22px;
+  padding:20px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.1);
+}
+
+.question p{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:12px;
+}
+
+.options label{
+  display:block;
+  padding:12px 18px;
+  margin-bottom:10px;
+  border-radius:10px;
+  background:rgba(255,255,255,0.15);
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.options label:hover{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+.options input{
+  margin-right:10px;
+}
+
+.quiz-btn{
+  display:block;
+  margin:30px auto 0;
+  padding:14px 40px;
+  font-size:18px;
+  font-weight:bold;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:#fff;
+}
+
+.result{
+  text-align:center;
+  margin-top:25px;
+  font-size:20px;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="quiz-container">
+<h2 class="quiz-title">Kali Linux Quiz</h2>
+
+<form id="quizForm">
+  <!-- Q1 -->
+<div class="question">
+<p>1. Kali Linux is based on?</p>
+<div class="options">
+<label><input type="radio" name="q1" value="Debian">Debian</label>
+<label><input type="radio" name="q1" value="Ubuntu">Ubuntu</label>
+<label><input type="radio" name="q1" value="Fedora">Fedora</label>
+<label><input type="radio" name="q1" value="Arch">Arch</label>
+</div>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+<p>2. Kali Linux is mainly used for?</p>
+<div class="options">
+<label><input type="radio" name="q2" value="Penetration Testing">Penetration Testing</label>
+<label><input type="radio" name="q2" value="Gaming">Gaming</label>
+<label><input type="radio" name="q2" value="Video Editing">Video Editing</label>
+<label><input type="radio" name="q2" value="Accounting">Accounting</label>
+</div>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+<p>3. Which tool is used for password cracking?</p>
+<div class="options">
+<label><input type="radio" name="q3" value="Hydra">Hydra</label>
+<label><input type="radio" name="q3" value="Nmap">Nmap</label>
+<label><input type="radio" name="q3" value="Wireshark">Wireshark</label>
+<label><input type="radio" name="q3" value="Burp">Burp Suite</label>
+</div>
+</div>
+
+<!-- Q4 -->
+<div class="question">
+<p>4. Default user in Kali Linux?</p>
+<div class="options">
+<label><input type="radio" name="q4" value="kali">kali</label>
+<label><input type="radio" name="q4" value="root">root</label>
+<label><input type="radio" name="q4" value="admin">admin</label>
+<label><input type="radio" name="q4" value="user">user</label>
+</div>
+</div>
+
+<!-- Q5 -->
+<div class="question">
+<p>5. Nmap is used for?</p>
+<div class="options">
+<label><input type="radio" name="q5" value="Port Scanning">Port Scanning</label>
+<label><input type="radio" name="q5" value="Password Cracking">Password Cracking</label>
+<label><input type="radio" name="q5" value="Email">Email</label>
+<label><input type="radio" name="q5" value="Firewall">Firewall</label>
+</div>
+</div>
+
+<!-- Q6 -->
+<div class="question">
+<p>6. Metasploit is a?</p>
+<div class="options">
+<label><input type="radio" name="q6" value="Exploitation Framework">Exploitation Framework</label>
+<label><input type="radio" name="q6" value="OS">Operating System</label>
+<label><input type="radio" name="q6" value="Browser">Browser</label>
+<label><input type="radio" name="q6" value="Antivirus">Antivirus</label>
+</div>
+</div>
+
+<!-- Q7 -->
+<div class="question">
+<p>7. Wireshark is used for?</p>
+<div class="options">
+<label><input type="radio" name="q7" value="Packet Analysis">Packet Analysis</label>
+<label><input type="radio" name="q7" value="Password Crack">Password Crack</label>
+<label><input type="radio" name="q7" value="Malware">Malware</label>
+<label><input type="radio" name="q7" value="Firewall">Firewall</label>
+</div>
+</div>
+
+<!-- Q8 -->
+<div class="question">
+<p>8. Which command updates Kali Linux?</p>
+<div class="options">
+<label><input type="radio" name="q8" value="apt update">apt update</label>
+<label><input type="radio" name="q8" value="ls">ls</label>
+<label><input type="radio" name="q8" value="pwd">pwd</label>
+<label><input type="radio" name="q8" value="rm">rm</label>
+</div>
+</div>
+
+<!-- Q9 -->
+<div class="question">
+<p>9. Kali Linux logo is?</p>
+<div class="options">
+<label><input type="radio" name="q9" value="Dragon">Dragon</label>
+<label><input type="radio" name="q9" value="Lion">Lion</label>
+<label><input type="radio" name="q9" value="Tiger">Tiger</label>
+<label><input type="radio" name="q9" value="Eagle">Eagle</label>
+</div>
+</div>
+
+<!-- Q10 -->
+<div class="question">
+<p>10. Kali Linux is legal to use?</p>
+<div class="options">
+<label><input type="radio" name="q10" value="Yes">Yes</label>
+<label><input type="radio" name="q10" value="No">No</label>
+<label><input type="radio" name="q10" value="Sometimes">Sometimes</label>
+<label><input type="radio" name="q10" value="Illegal">Illegal</label>
+</div>
+</div>
+
+<!-- QUESTIONS (unchanged) -->
+
+<button type="button" class="quiz-btn" onclick="checkQuiz()">Submit Quiz</button>
+<p class="result" id="result"></p>
+
+</form>
+</div>
+
+<script>
+function checkQuiz(){
+
+  const answers = {
+    q1:"Debian",
+    q2:"Penetration Testing",
+    q3:"Hydra",
+    q4:"kali",
+    q5:"Port Scanning",
+    q6:"Exploitation Framework",
+    q7:"Packet Analysis",
+    q8:"apt update",
+    q9:"Dragon",
+    q10:"Yes"
+  };
+
+  let score = 0;
+
+  for (let q in answers) {
+    let userAns = document.querySelector(`input[name="${q}"]:checked`);
+    if (userAns && userAns.value === answers[q]) {
+      score++;
+    }
+  }
+
+  let result = document.getElementById("result");
+
+  if (score >= 5) {
+    result.innerHTML = `🎉 <b>PASSED</b><br>
+                        Score: ${score}/10<br>
+                        Certificate unlocked ✅`;
+
+    localStorage.setItem("quizPassed", "yes");
+
+    setTimeout(() => {
+      window.location.href = "kali.html";
+    }, 2500);
+
+  } else {
+    result.innerHTML = `❌ <b>FAILED</b><br>
+                        Score: ${score}/10<br>
+                        Minimum 5 required`;
+  }
+}
+</script>
+
+</body>
+</html>
